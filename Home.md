@@ -1,7 +1,7 @@
 | Anforderung   | Feature/Bug   | Kommentar     | Stand         | Tickets       |   
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Ausgewählte Blöcke nicht bearbeitbar  | Feature  | Lösung erfolgt auf Courseware-Seite  | Konzept  | [#94](https://github.com/marcelkipp/ePortfolio/issues/94) |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Mehrere Supervisoren pro Gruppe  | Feature  | -  | In Umsetzung  | [#112](https://github.com/marcelkipp/ePortfolio/issues/112)  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
