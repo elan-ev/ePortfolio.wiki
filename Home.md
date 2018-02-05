@@ -2,7 +2,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Ausgewählte Blöcke nicht bearbeitbar  | Feature  | Lösung erfolgt auf Courseware-Seite  | Konzept  | [#94](https://github.com/marcelkipp/ePortfolio/issues/94) |
 | Mehrere Supervisoren pro Gruppe  | Feature  | -  | In Umsetzung  | [#112](https://github.com/marcelkipp/ePortfolio/issues/112)  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Datenbankzugriffe   | Codequalität  | -  | In Umsetzung  | [#110](https://github.com/marcelkipp/ePortfolio/issues/110)  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
