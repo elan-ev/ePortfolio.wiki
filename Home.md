@@ -6,6 +6,6 @@
 | Migrationen für Installation des Plugins  | Bug  | -  | in Umsetzung  | [#109](https://github.com/marcelkipp/ePortfolio/issues/109)  |
 | Unter "Block hinzufügen" soll "Download" bitte umbenannt werden in "Datei"  | Layout  | Courseware  | -  | -  |
 | Kapitelreihenfolge in der Sidebar  | Bug  | -  | in Umsetzung  | [#106](https://github.com/marcelkipp/ePortfolio/issues/106)  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Tipps&Hilfe  | -  | -  | -  | [#107](https://github.com/marcelkipp/ePortfolio/issues/107)  |
+| Portfoliovorlage erstellen  | Feature  | -  | -  | -  |
 
