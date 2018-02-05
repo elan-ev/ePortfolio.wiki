@@ -7,5 +7,5 @@
 | Unter "Block hinzufügen" soll "Download" bitte umbenannt werden in "Datei"  | Layout  | Courseware  | -  | -  |
 | Kapitelreihenfolge in der Sidebar  | Bug  | -  | in Umsetzung  | [#106](https://github.com/marcelkipp/ePortfolio/issues/106)  |
 | Tipps&Hilfe  | -  | -  | -  | [#107](https://github.com/marcelkipp/ePortfolio/issues/107)  |
-| Portfoliovorlage erstellen  | Feature  | -  | -  | -  |
+| Portfoliovorlage erstellen  | Feature  | -  | BEHOBEN  | [#93](https://github.com/marcelkipp/ePortfolio/issues/93)  |
 
