@@ -8,4 +8,4 @@
 | Kapitelreihenfolge in der Sidebar  | Bug  | -  | in Umsetzung  | [#106](https://github.com/marcelkipp/ePortfolio/issues/106)  |
 | Tipps&Hilfe  | -  | -  | -  | [#107](https://github.com/marcelkipp/ePortfolio/issues/107)  |
 | Portfoliovorlage erstellen  | Feature  | -  | BEHOBEN  | [#93](https://github.com/marcelkipp/ePortfolio/issues/93)  |
-
+| Portfolio-blöcke aus der Courseware sollten im Produktivsystem nicht für alle Nutzer sichtbar sein, sondern nur innerhalb von Portfolios  | Kompatibilität  | -  | in Umsetzung  | [#122](https://github.com/marcelkipp/ePortfolio/issues/122)  |
