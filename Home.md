@@ -6,6 +6,6 @@
 | Kapitelreihenfolge in der Sidebar  | Bug  | -  | in Umsetzung  | [#106](https://github.com/marcelkipp/ePortfolio/issues/106)  |
 | Tipps&Hilfe  | -  | -  | -  | [#107](https://github.com/marcelkipp/ePortfolio/issues/107)  |
 | Portfolio-blöcke aus der Courseware sollten im Produktivsystem nicht für alle Nutzer sichtbar sein, sondern nur innerhalb von Portfolios  | Kompatibilität  | -  | in Umsetzung  | [#122](https://github.com/marcelkipp/ePortfolio/issues/122)  |
-| Datenbankzugriffe   | Codequalität  | -  | FERTIG  | [#110](https://github.com/marcelkipp/ePortfolio/issues/110)  |
-| Migrationen für Installation des Plugins  | Bug  | -  | FERTIG ( | [#109](https://github.com/marcelkipp/ePortfolio/issues/109)  |
+| Datenbankzugriffe   | Codequalität  | -  | FERTIG (22.02.1018) | [#110](https://github.com/marcelkipp/ePortfolio/issues/110)  |
+| Migrationen für Installation des Plugins  | Bug  | -  | FERTIG (22.02.1018) | [#109](https://github.com/marcelkipp/ePortfolio/issues/109)  |
 | Portfoliovorlage erstellen  | Feature  | -  | BEHOBEN (04.12.2017) | [#93](https://github.com/marcelkipp/ePortfolio/issues/93)  |
