@@ -2,6 +2,7 @@
 
 | Anforderung   | Feature/Bug   | Kommentar     | Stand         | Tickets       |   
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Opische Dartellung der Blockfreigaben | Enhancement | - | - | [#158](https://github.com/marcelkipp/ePortfolio/issues/158) |
 | Ausgewählte Blöcke nicht bearbeitbar  | Feature  | Lösung erfolgt auf Courseware-Seite  | Umgesetzt, muss noch im Testsystem aktualisiert werden  | [#94](https://github.com/marcelkipp/ePortfolio/issues/94) |
 | Tipps&Hilfe  | -  | -  | FERTIG (16.03.2018) | [#107](https://github.com/marcelkipp/ePortfolio/issues/107)  |
 | Kapitelreihenfolge in der Sidebar  | Bug  | -  | FERTIG (08.03.2018) | [#106](https://github.com/marcelkipp/ePortfolio/issues/106)  |
