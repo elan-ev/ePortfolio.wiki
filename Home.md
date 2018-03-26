@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Darstellung von gesperrten Bereichen für Studierende | Usability | - | - | [#159](https://github.com/marcelkipp/ePortfolio/issues/159) |
 | Opische Darstellung der Blockfreigaben | Usability | - | - | [#158](https://github.com/marcelkipp/ePortfolio/issues/158) |
-| Ausgewählte Blöcke nicht bearbeitbar  | Feature  | Lösung erfolgt auf Courseware-Seite  | Umgesetzt, muss noch im Testsystem aktualisiert werden  | [#94](https://github.com/marcelkipp/ePortfolio/issues/94) |
+| Ausgewählte Blöcke nicht bearbeitbar  | Feature  | Lösung jetzt doch größtenteils im Portfolio-Plugin  | FERTIG (21.03.2018)  | [#94](https://github.com/marcelkipp/ePortfolio/issues/94) |
 | Tipps&Hilfe  | -  | -  | FERTIG (16.03.2018) | [#107](https://github.com/marcelkipp/ePortfolio/issues/107)  |
 | Kapitelreihenfolge in der Sidebar  | Bug  | -  | FERTIG (08.03.2018) | [#106](https://github.com/marcelkipp/ePortfolio/issues/106)  |
 | Mehrere Supervisoren pro Gruppe  | Feature  | -  | FERTIG (07.03.2018)  | [#112](https://github.com/marcelkipp/ePortfolio/issues/112)  |
