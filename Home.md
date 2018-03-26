@@ -1,7 +1,6 @@
 | Anforderung   | Feature/Bug   | Kommentar     | Stand         | Tickets       |   
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Ausgewählte Blöcke nicht bearbeitbar  | Feature  | Lösung erfolgt auf Courseware-Seite  | Umgesetzt, muss noch im Testsystem aktualisiert werden  | [#94](https://github.com/marcelkipp/ePortfolio/issues/94) |
-| Unter "Block hinzufügen" soll "Download" bitte umbenannt werden in "Datei" - lassen wir erstmal, weil das eine Anpassung des Courseware-Plugins erfordern würde  | Layout/Wording  | Courseware  | GESTRICHEN | -  |
 | Tipps&Hilfe  | -  | -  | Umgesetzt, muss noch im Testsystem aktualisiert werden (16.03.2018) | [#107](https://github.com/marcelkipp/ePortfolio/issues/107)  |
 | Kapitelreihenfolge in der Sidebar  | Bug  | -  | FERTIG (08.03.2018) | [#106](https://github.com/marcelkipp/ePortfolio/issues/106)  |
 | Mehrere Supervisoren pro Gruppe  | Feature  | -  | FERTIG (07.03.2018)  | [#112](https://github.com/marcelkipp/ePortfolio/issues/112)  |
@@ -9,3 +8,4 @@
 | Datenbankzugriffe   | Codequalität  | -  | FERTIG (22.02.1018) | [#110](https://github.com/marcelkipp/ePortfolio/issues/110)  |
 | Migrationen für Installation des Plugins  | Bug  | -  | FERTIG (22.02.1018) | [#109](https://github.com/marcelkipp/ePortfolio/issues/109)  |
 | Portfoliovorlage erstellen  | Feature  | -  | BEHOBEN (04.12.2017) | [#93](https://github.com/marcelkipp/ePortfolio/issues/93)  |
+| Unter "Block hinzufügen" soll "Download" bitte umbenannt werden in "Datei" - lassen wir erstmal, weil das eine Anpassung des Courseware-Plugins erfordern würde  | Layout/Wording  | Courseware  | GESTRICHEN | -  |
