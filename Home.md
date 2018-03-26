@@ -1,6 +1,6 @@
 | Anforderung   | Feature/Bug   | Kommentar     | Stand         | Tickets       |   
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Ausgewählte Blöcke nicht bearbeitbar  | Feature  | Lösung erfolgt auf Courseware-Seite  | Konzept  | [#94](https://github.com/marcelkipp/ePortfolio/issues/94) |
+| Ausgewählte Blöcke nicht bearbeitbar  | Feature  | Lösung erfolgt auf Courseware-Seite  | Umgesetzt, muss noch im Testsystem aktualisiert werden  | [#94](https://github.com/marcelkipp/ePortfolio/issues/94) |
 | Unter "Block hinzufügen" soll "Download" bitte umbenannt werden in "Datei"  | Layout/Wording  | Courseware  | -  | -  |
 | Kapitelreihenfolge in der Sidebar  | Bug  | -  | in Umsetzung  | [#106](https://github.com/marcelkipp/ePortfolio/issues/106)  |
 | Tipps&Hilfe  | -  | -  | -  | [#107](https://github.com/marcelkipp/ePortfolio/issues/107)  |
